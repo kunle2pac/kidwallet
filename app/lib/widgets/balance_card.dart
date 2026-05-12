@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 class BalanceCard extends StatelessWidget {
   const BalanceCard({super.key, required this.balance, this.currency = 'XLM'});
