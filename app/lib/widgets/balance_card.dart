@@ -16,7 +16,7 @@ class BalanceCard extends StatelessWidget {
           children: [
             const Text('Balance', style: TextStyle(fontSize: 12)),
             Text(
-              '\ \',
+              'balance currency',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
           ],
